@@ -34,7 +34,7 @@ class Base(DeclarativeBase):
     pass
 
 class Item(Base):
-    __tablename__ = "item"
+    __tablename__ = "items"
 
     id: Mapped[int] = mapped_column(primary_key=True) # SQLAlchemy version 2.x
     name: Mapped[str] = mapped_column(String(100), index=True)
